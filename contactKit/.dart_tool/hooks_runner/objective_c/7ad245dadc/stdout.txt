@@ -1,0 +1,57 @@
+Running `(cd /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/; ANDROID_HOME=/Users/admin/Library/Android/sdk TMPDIR=/var/folders/46/7lmyg7jn6j5ffsr0dx5f1x140000gn/T/ PATH=/opt/homebrew/opt/python@3.12/libexec/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Users/admin/Library/Android/sdk/platform-tools:/Users/admin/.pub-cache/bin HOME=/Users/admin /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/package_config.json /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/objective_c/7ad245dadc/hook.dill --config=/Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/objective_c/7ad245dadc/input.json )`.
+INFO: 2026-12-13 09:00:58.153292: Using compiler /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang from BuildInput.cCompiler.cc.
+
+INFO: 2026-12-13 09:00:58.155492: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/include/dart_api_dl.c -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-12-13 09:00:58.156157: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/objective_c.c -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o
+
+INFO: 2026-12-13 09:00:58.156271: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/input_stream_adapter.m -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-12-13 09:00:58.156425: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/observer.m -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+.m.o
+
+INFO: 2026-12-13 09:00:58.156494: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/ns_number.m -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o
+
+INFO: 2026-12-13 09:00:58.156700: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/protocol.m -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+INFO: 2026-12-13 09:00:58.156849: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/admin/.pub-cache/hosted/pub.dev/objective_c-9.6.4/src/objective_c_bindings_generated.m -fpic -gline-tables-only -I src -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-12-13 09:00:58.185933: 
+INFO: 2026-12-13 09:00:58.186: 
+INFO: 2026-12-13 09:00:58.186017: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-12-13 09:00:58.198390: 
+INFO: 2026-12-13 09:00:58.198426: 
+INFO: 2026-12-13 09:00:58.198436: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o
+
+INFO: 2026-12-13 09:00:58.199904: 
+INFO: 2026-12-13 09:00:58.199927: 
+INFO: 2026-12-13 09:00:58.199936: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+INFO: 2026-12-13 09:00:58.202520: 
+INFO: 2026-12-13 09:00:58.202543: 
+INFO: 2026-12-13 09:00:58.202551: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+INFO: 2026-12-13 09:00:58.336468: 
+INFO: 2026-12-13 09:00:58.336499: 
+INFO: 2026-12-13 09:00:58.336507: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o
+
+INFO: 2026-12-13 09:00:58.341154: 
+INFO: 2026-12-13 09:00:58.341188: 
+INFO: 2026-12-13 09:00:58.341197: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o
+
+INFO: 2026-12-13 09:00:58.344991: 
+INFO: 2026-12-13 09:00:58.345021: 
+INFO: 2026-12-13 09:00:58.345029: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-12-13 09:00:58.366136: 
+INFO: 2026-12-13 09:00:58.366151: 
+INFO: 2026-12-13 09:00:58.366160: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-12-13 09:00:58.366414: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -framework Foundation /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o -o /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+
+INFO: 2026-12-13 09:00:58.417993: 
+INFO: 2026-12-13 09:00:58.418046: 
+INFO: 2026-12-13 09:00:58.418055: Generated /Users/george/flutterPorject/gitlab/xkit-flutter/oversea/contactKit/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+

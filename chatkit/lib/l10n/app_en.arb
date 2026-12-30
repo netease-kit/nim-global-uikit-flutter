@@ -1,0 +1,544 @@
+{
+  "@@locale": "en",
+  "chat": "Chat",
+  "noConversationSelected": "No conversation selected",
+  "conversationId": "Conversation ID",
+  "conversationType": "Conversation type",
+  "noMessages": "No messages yet",
+  "pinnedMessages": "Mark",
+  "noPinnedMessages": "No marked messages",
+  "favorites": "Favorites",
+  "noFavorites": "No favorites",
+  "searchMessages": "Search messages",
+  "searchHint": "Search",
+  "noSearchResults": "No results",
+  "forwardedMessages": "Forwarded messages",
+  "video": "Video",
+  "noImage": "No image",
+  "failedToLoadVideo": "Failed to load video",
+  "voiceCall": "Voice call",
+  "videoCall": "Video call",
+  "photo": "Album",
+  "imageMessage": "Image",
+  "@imageMessage": {
+    "description": "Quote summary: imageMessage"
+  },
+  "camera": "Camera",
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Camera chooser: capture a still photo"
+  },
+  "recordVideo": "Record Video",
+  "@recordVideo": {
+    "description": "Camera chooser: record a video"
+  },
+  "file": "File",
+  "stickers": "Stickers",
+  "select": "Select",
+  "copy": "Copy",
+  "reply": "Reply",
+  "recall": "Recall",
+  "delete": "Delete",
+  "pin": "Mark",
+  "unpin": "Unmark",
+  "favorite": "Favorite",
+  "translate": "Translate",
+  "hideTranslation": "Hide translation",
+  "voiceToText": "Voice to text",
+  "react": "React",
+  "forwardOneByOne": "Forward one by one",
+  "mergeForward": "Merge and forward",
+  "forward": "Forward",
+  "typing": "typing...",
+  "read": "Read",
+  "unread": "Unread",
+  "messageReadStatus": "Message Read Status",
+  "readCount": "Read ({count})",
+  "@readCount": {
+    "description": "Read tab with the number of members who read the message",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "unreadCount": "Unread ({count})",
+  "@unreadCount": {
+    "description": "Unread tab with the number of members who have not read",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allRead": "All read",
+  "allUnread": "All unread",
+  "groupMembers": "{count, plural, =1{1 member} other{{count} members}}",
+  "@groupMembers": {
+    "description": "Group chat header subtitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "messageCount": "{count} messages",
+  "@messageCount": {
+    "description": "Merged forward card: number of forwarded messages",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatHistory": "Chat history",
+  "messageRecalled": "Message recalled",
+  "messageUnavailable": "Message recalled or deleted",
+  "@messageUnavailable": {
+    "description": "Quote summary: the quoted message cannot be loaded"
+  },
+  "messageHint": "Message",
+  "loadFailed": "Load failed",
+  "send": "Send",
+  "selectedCount": "Selected {count}",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "forwardSelectionLimit": "Select no more than {count} messages",
+  "@forwardSelectionLimit": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "cannotForwardMessages": "Some selected messages cannot be forwarded",
+  "confirmDeleteMessages": "Delete {count} selected messages?",
+  "@confirmDeleteMessages": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "locateMessage": "Locate message",
+  "copySuccess": "Copied",
+  "forwardTranslation": "Forward translation",
+  "chatSettings": "Chat settings",
+  "@chatSettings": {
+    "description": "Chat settings page: chatSettings"
+  },
+  "mark": "Mark",
+  "@mark": {
+    "description": "Chat settings page: mark"
+  },
+  "messageReminder": "Notifications",
+  "@messageReminder": {
+    "description": "Chat settings page: messageReminder"
+  },
+  "pinChat": "Pin chat",
+  "@pinChat": {
+    "description": "Chat settings page: pinChat"
+  },
+  "blockList": "Block",
+  "@blockList": {
+    "description": "Chat settings page: blockList"
+  },
+  "inviteMembers": "Invite",
+  "@inviteMembers": {
+    "description": "Chat settings page: inviteMembers"
+  },
+  "settingsLoadFailed": "Could not load settings",
+  "@settingsLoadFailed": {
+    "description": "Chat settings page: settingsLoadFailed"
+  },
+  "voiceTooShort": "Hold for at least one second",
+  "@voiceTooShort": {
+    "description": "Voice recording: voiceTooShort"
+  },
+  "voiceMaxReached": "Up to one minute",
+  "@voiceMaxReached": {
+    "description": "Voice recording: voiceMaxReached"
+  },
+  "more": "More",
+  "@more": {
+    "description": "Long-press menu: more"
+  },
+  "voiceMessage": "Voice message",
+  "@voiceMessage": {
+    "description": "Quote summary: voiceMessage"
+  },
+  "locationMessage": "Location",
+  "@locationMessage": {
+    "description": "Quote summary: locationMessage"
+  },
+  "otherMessage": "Message",
+  "@otherMessage": {
+    "description": "Quote summary: otherMessage"
+  },
+  "replyingTo": "Replying to {name}",
+  "@replyingTo": {
+    "description": "Quote summary: replyingTo",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "stickerMessage": "Sticker",
+  "@stickerMessage": {
+    "description": "Quote summary: stickerMessage"
+  },
+  "callMessage": "Call",
+  "@callMessage": {
+    "description": "Quote summary: callMessage"
+  },
+  "me": "You",
+  "@me": {
+    "description": "Quote summary: current user"
+  }
+,
+  "mentionAll": "All Member",
+  "@mentionAll": {
+    "description": "@ picker: mention every group member"
+  },
+  "groupMembersTitle": "Members",
+  "groupMemberCount": "{count} Members",
+  "@groupMemberCount": {
+    "description": "Members card header count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "history": "History",
+  "notifications": "Notifications",
+  "myNicknameInGroup": "My nickname in the group",
+  "groupMute": "Group mute",
+  "inviteOthers": "Invite others",
+  "editGroupInfo": "Edit group info",
+  "requireInviteeConsent": "Require invitee's consent?",
+  "everyone": "Everyone",
+  "admins": "Admins",
+  "administrator": "Administrator",
+  "leaveGroup": "Leave Group",
+  "leaveDiscussionGroup": "Leave Discussion Group",
+  "disbandGroup": "Disband Group",
+  "groupProfileTitle": "Group Info",
+  "groupAvatar": "Group Avatar",
+  "avatar": "Avatar",
+  "changeAvatar": "Change Avatar",
+  "shoot": "Shoot",
+  "album": "Album",
+  "defaultAvatar": "Default Avatar",
+  "groupName": "Group Name",
+  "editName": "Edit Name",
+  "editDescription": "Edit Description",
+  "discussionGroupName": "Discussion Group Name",
+  "groupIntroduction": "Group Introduction",
+  "save": "Save",
+  "done": "Done",
+  "groupId": "Group ID",
+  "groupType": "Group type",
+  "advancedGroup": "Advanced group",
+  "discussionGroup": "Discussion group",
+  "uploadFromAlbum": "Upload from album",
+  "presetAvatarHint": "Or pick a preset avatar",
+  "operationFailed": "Operation failed, please retry",
+  "groupIdCopied": "Group ID copied",
+  "add": "Add",
+  "comingSoon": "Coming soon",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "settingTitle": "Setting",
+  "mySettingTitle": "My Setting",
+  "permissionTitle": "Permission",
+  "groupDismissed": "This group has been disbanded",
+  "groupRemoved": "You have been removed from this group",
+  "mediaTitle": "Media",
+  "documentsTitle": "Documents",
+  "noMedia": "No media yet",
+  "noDocuments": "No documents yet",
+  "retry": "Retry",
+  "pinned": "Marked",
+  "pinnedBy": "{name} Marked",
+  "@pinnedBy": {
+    "description": "Pinned message footer: the user who pinned the message",
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "messagesTab": "Messages",
+  "documentsTab": "Documents",
+  "photosVideosTab": "Photos/Videos",
+  "searchMessagesPrompt": "Search Messages",
+  "operationFailed": "Operation failed",
+  "saveSuccess": "Saved",
+  "saveFailed": "Save failed",
+
+  "chatMutedHint": "Mute",
+  "chatNotificationUnknown": "Unknown notification",
+  "chatNotificationSeparator": ", ",
+  "chatNotificationTeamInvite": "{user} invited {members} to join the group",
+  "@chatNotificationTeamInvite": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationDiscussionInvite": "{user} invited {members} to join the discussion group",
+  "@chatNotificationDiscussionInvite": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationTeamRemove": "{members} have been removed from the group",
+  "@chatNotificationTeamRemove": {
+    "description": "Team notification",
+    "placeholders": {
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationDiscussionRemove": "{members} have been removed from the discussion group",
+  "@chatNotificationDiscussionRemove": {
+    "description": "Team notification",
+    "placeholders": {
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationTeamLeave": "{user} left the group",
+  "@chatNotificationTeamLeave": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationDiscussionLeave": "{user} left the discussion group",
+  "@chatNotificationDiscussionLeave": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationTeamDismiss": "{user} disbanded the group",
+  "@chatNotificationTeamDismiss": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationJoinApproved": "Manager approved {members}'s request to join",
+  "@chatNotificationJoinApproved": {
+    "description": "Team notification",
+    "placeholders": {
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationOwnerTransferred": "{user} transferred group ownership to {members}",
+  "@chatNotificationOwnerTransferred": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationManagerAdded": "{member} was set as manager",
+  "@chatNotificationManagerAdded": {
+    "description": "Team notification",
+    "placeholders": {
+      "member": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationManagerRemoved": "{member} was removed as manager",
+  "@chatNotificationManagerRemoved": {
+    "description": "Team notification",
+    "placeholders": {
+      "member": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationInviteAccepted": "{user} accepted {members}'s invitation to join",
+  "@chatNotificationInviteAccepted": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationMuted": "{members} was muted by the manager",
+  "@chatNotificationMuted": {
+    "description": "Team notification",
+    "placeholders": {
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationUnmuted": "{members} was unmuted by the manager",
+  "@chatNotificationUnmuted": {
+    "description": "Team notification",
+    "placeholders": {
+      "members": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationNameUpdated": "{user} updated the group name to \"{name}\"",
+  "@chatNotificationNameUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationIntroUpdated": "{user} updated the group description",
+  "@chatNotificationIntroUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationAnnouncementUpdated": "Group announcement changed to {notice}",
+  "@chatNotificationAnnouncementUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "notice": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationJoinModeApply": "{user} enabled join approval",
+  "@chatNotificationJoinModeApply": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationJoinModeFree": "{user} disabled join approval",
+  "@chatNotificationJoinModeFree": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationJoinModeInviteOnly": "Group join permission changed: nobody can apply to join",
+  "chatNotificationExtensionUpdated": "Group extension updated to {value}",
+  "@chatNotificationExtensionUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationAvatarUpdated": "{user} updated the group avatar",
+  "@chatNotificationAvatarUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationInviteScopeUpdated": "{user} updated the invite permission to \"{permission}\"",
+  "@chatNotificationInviteScopeUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "permission": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationInfoScopeUpdated": "{user} updated the group info permission to \"{permission}\"",
+  "@chatNotificationInfoScopeUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      },
+      "permission": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationInviteeApprovalOn": "{user} enabled approval for group invitations",
+  "@chatNotificationInviteeApprovalOn": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationInviteeApprovalOff": "{user} disabled approval for group invitations",
+  "@chatNotificationInviteeApprovalOff": {
+    "description": "Team notification",
+    "placeholders": {
+      "user": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationExtensionScopeUpdated": "Group extension edit permission changed to {permission}",
+  "@chatNotificationExtensionScopeUpdated": {
+    "description": "Team notification",
+    "placeholders": {
+      "permission": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNotificationMuteAll": "Group mute enabled",
+  "chatNotificationUnmuteAll": "Group mute disabled",
+  "chatNotificationAitAllEveryone": "@all permission updated to everyone",
+  "chatNotificationAitAllManagers": "@all permission updated to owner and admins"
+
+}
