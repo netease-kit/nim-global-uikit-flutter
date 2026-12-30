@@ -1,0 +1,49 @@
+name: uikit_demo
+description: Runnable demo for the overseas UI Kit foundation.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.8.1
+  chatcore:
+    path: ../chatcore
+  chatkit:
+    path: ../chatkit
+  conversation_kit:
+    path: ../conversationKit
+  contact_kit:
+    path: ../contactKit
+  dio: ^5.7.0
+  nim_core_v2: ^10.10.10
+  shared_preferences: ^2.3.0
+  path_provider: ^2.1.5
+  webview_flutter: ^4.10.0
+  lottie: ^3.3.1
+  uuid: ^4.4.0
+  netease_callkit: ^4.8.8
+  netease_callkit_ui: ^4.8.8
+
+  flutter_svg: ^2.0.17
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/login_loading.json
+    - assets/tabs/
+
+dependency_overrides:
+  record_platform_interface: 1.2.0

@@ -1,0 +1,28 @@
+name: chatcore
+description: Shared routing and dependency contracts for the overseas UI Kit.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  crypto: ^3.0.6
+  go_router: ^14.8.1
+  netease_corekit: ^1.3.1
+  nim_core_v2: ^10.10.10
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  sqflite: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true

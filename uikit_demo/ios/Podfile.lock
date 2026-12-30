@@ -1,0 +1,141 @@
+PODS:
+  - Flutter (1.0.0)
+  - fluttertoast (0.0.2):
+    - Flutter
+  - NECommonKit (9.7.9):
+    - YXAlog
+  - NECoreKit (9.8.4):
+    - YXAlog
+  - NEDyldYuv1 (0.0.3)
+  - NERtcCallKit/FCS_Special (4.8.8):
+    - NECommonKit
+    - NECoreKit
+    - NEXKitBase
+    - NIMSDK_LITE/FCS
+  - NERtcSDK (5.9.11):
+    - NERtcSDK/AiDenoise (= 5.9.11)
+    - NERtcSDK/AiHowling (= 5.9.11)
+    - NERtcSDK/Beauty (= 5.9.11)
+    - NERtcSDK/FaceDetect (= 5.9.11)
+    - NERtcSDK/FaceEnhance (= 5.9.11)
+    - NERtcSDK/Nenn (= 5.9.11)
+    - NERtcSDK/RtcBasic (= 5.9.11)
+    - NERtcSDK/ScreenShare (= 5.9.11)
+    - NERtcSDK/Segment (= 5.9.11)
+    - NERtcSDK/SpatialSound (= 5.9.11)
+    - NERtcSDK/SuperResolution (= 5.9.11)
+    - NERtcSDK/VideoDenoise (= 5.9.11)
+  - NERtcSDK/AiDenoise (5.9.11)
+  - NERtcSDK/AiHowling (5.9.11)
+  - NERtcSDK/Beauty (5.9.11)
+  - NERtcSDK/FaceDetect (5.9.11)
+  - NERtcSDK/FaceEnhance (5.9.11)
+  - NERtcSDK/Nenn (5.9.11)
+  - NERtcSDK/RtcBasic (5.9.11)
+  - NERtcSDK/ScreenShare (5.9.11)
+  - NERtcSDK/Segment (5.9.11)
+  - NERtcSDK/SpatialSound (5.9.11)
+  - NERtcSDK/SuperResolution (5.9.11)
+  - NERtcSDK/VideoDenoise (5.9.11)
+  - netease_callkit (0.0.1):
+    - Flutter
+    - NEDyldYuv1
+    - NERtcCallKit/FCS_Special (= 4.8.8)
+    - NERtcSDK
+  - netease_callkit_ui (0.0.1):
+    - Flutter
+    - NEDyldYuv1
+    - NERtcCallKit/FCS_Special (= 4.8.8)
+    - NERtcSDK (= 5.9.11)
+    - SDWebImage
+    - SnapKit
+  - NEXKitBase (1.1.1)
+  - nim_core_v2 (10.9.40):
+    - Flutter
+    - NIMSDK/QChat (~> 10.11.10)
+    - NIMSDK_LITE/FCS (~> 10.11.10)
+    - NIMSDK_LITE/FTS (~> 10.11.10)
+    - YXAlog
+  - NIMSDK/QChat (10.11.15):
+    - YXArtemis_XCFramework
+  - NIMSDK_LITE/FCS (10.11.15):
+    - YXArtemis_XCFramework
+  - NIMSDK_LITE/FTS (10.11.15):
+    - YXArtemis_XCFramework
+  - record_darwin (1.0.0):
+    - Flutter
+  - SDWebImage (5.21.7):
+    - SDWebImage/Core (= 5.21.7)
+  - SDWebImage/Core (5.21.7)
+  - SnapKit (5.7.1)
+  - yunxin_alog (0.0.1):
+    - Flutter
+    - YXAlog
+  - YXAlog (2.0.1)
+  - YXArtemis_XCFramework (1.1.7)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - fluttertoast (from `.symlinks/plugins/fluttertoast/ios`)
+  - netease_callkit (from `.symlinks/plugins/netease_callkit/ios`)
+  - netease_callkit_ui (from `.symlinks/plugins/netease_callkit_ui/ios`)
+  - nim_core_v2 (from `.symlinks/plugins/nim_core_v2/ios`)
+  - record_darwin (from `.symlinks/plugins/record_darwin/ios`)
+  - yunxin_alog (from `.symlinks/plugins/yunxin_alog/ios`)
+
+SPEC REPOS:
+  https://github.com/netease-im/Specs.git:
+    - NIMSDK
+    - NIMSDK_LITE
+    - YXAlog
+    - YXArtemis_XCFramework
+  trunk:
+    - NECommonKit
+    - NECoreKit
+    - NEDyldYuv1
+    - NERtcCallKit
+    - NERtcSDK
+    - NEXKitBase
+    - SDWebImage
+    - SnapKit
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  fluttertoast:
+    :path: ".symlinks/plugins/fluttertoast/ios"
+  netease_callkit:
+    :path: ".symlinks/plugins/netease_callkit/ios"
+  netease_callkit_ui:
+    :path: ".symlinks/plugins/netease_callkit_ui/ios"
+  nim_core_v2:
+    :path: ".symlinks/plugins/nim_core_v2/ios"
+  record_darwin:
+    :path: ".symlinks/plugins/record_darwin/ios"
+  yunxin_alog:
+    :path: ".symlinks/plugins/yunxin_alog/ios"
+
+SPEC CHECKSUMS:
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  fluttertoast: 2c67e14dce98bbdb200df9e1acf610d7a6264ea1
+  NECommonKit: 4999dc6180c43f81e48f3433d872eab9c771e8ec
+  NECoreKit: 31bfc066b857eb3bdd0369956a7de6d65e8e1191
+  NEDyldYuv1: ad24e8359a128b6ef4284cd43c01409f1b87bae5
+  NERtcCallKit: e5a4fb7fce1841d899fa41159e205e4fa62faba0
+  NERtcSDK: b7cc1846af63bd8e18521db774dccdfa5f6e12c5
+  netease_callkit: d70454aa28a3811d4e39c64cdf56722b628c185e
+  netease_callkit_ui: 13c55859e39efd71ef94b2cc13ef07c3495ec42e
+  NEXKitBase: 96ba29cfff8ab21048c5cc0439e12d5fd5e746a2
+  nim_core_v2: 7fd609e69c91f57d92cd713ad6248348081ffc51
+  NIMSDK: eda9501ba00da72daf8aaa6616a149f7808a36a3
+  NIMSDK_LITE: 0696175984eeb4129ee09e0cd41494160b6a463e
+  record_darwin: fb1f375f1d9603714f55b8708a903bbb91ffdb0a
+  SDWebImage: e9fc87c1aab89a8ab1bbd74eba378c6f53be8abf
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  yunxin_alog: 5714e2cff606dbf41702ebf20454c774a9f67266
+  YXAlog: c69960f32849619afae34a5772c9cbec3d62706b
+  YXArtemis_XCFramework: c32d7527568b029ba7c374a3bb294337c47d632d
+
+PODFILE CHECKSUM: f01b2831b6abd7da36d7ac40bee91974b4458938
+
+COCOAPODS: 1.17.0

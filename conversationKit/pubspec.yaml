@@ -1,0 +1,31 @@
+name: conversation_kit
+description: Conversation entry UI for the overseas UI Kit.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  go_router: ^14.8.1
+  flutter_svg: ^2.0.17
+  flutter_riverpod: ^2.6.1
+  intl: any
+  netease_corekit: ^1.3.1
+  chatcore:
+    path: ../chatcore
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/icons/
